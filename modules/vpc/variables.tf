@@ -25,3 +25,15 @@ variable "tags" {
   type        = map(string)
   default     = {}
 }
+
+variable "enable_s3_endpoint" {
+  description = "Create a free S3 Gateway Endpoint to route S3 traffic off the NAT Gateway"
+  type        = bool
+  default     = false
+}
+
+variable "enable_dynamodb_endpoint" {
+  description = "Create a free DynamoDB Gateway Endpoint to route DynamoDB traffic off the NAT Gateway"
+  type        = bool
+  default     = false
+}
